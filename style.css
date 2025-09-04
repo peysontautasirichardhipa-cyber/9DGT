@@ -1,0 +1,36 @@
+h3 {
+    color:goldenrod;
+    background-color:white;
+    font-size: x-large;
+    text-align: center;
+}
+html{
+    background-color: darkblue;
+}
+p {
+    color: goldenrod;
+    text-align: left;
+    font-size: medium;
+    line-height: 190%;
+}
+h1 {
+    color: goldenrod;
+    background-color: white;
+    font-size: xx-large;
+    text-align: center;
+}
+h6 {
+    color: goldenrod;
+    text-align: center;
+    background-color: white;
+}
+h4 {
+    color: goldenrod;
+    background-color: white;
+}
+img {
+    width: 1800px;
+}
+#saint {
+    width: fit-content;
+}
